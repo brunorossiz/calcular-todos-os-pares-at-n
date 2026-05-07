@@ -1,0 +1,17 @@
+#include <stdio.h>
+#include <math.h>
+
+int main(){
+    int num, i = 0, soma = 0;
+    printf("digite um numero inteiro para calcular todos os numeros pares ate ele: ");
+    scanf("%d", &num);
+    while(i <= num){
+        if(i % 2 == 0){
+        soma = num + i;
+        }
+        i++;
+    }
+    printf("\na soma dos numeros pares ate %d é %d", num, soma);
+
+    return 0;
+}
